@@ -16,8 +16,7 @@ const Footer = () => {
                 Software Developer | Full-Stack Developer
               </p>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Computer Science graduate building practical, production-ready software with React, Node.js and
-                PostgreSQL.
+                Computer Science graduate with experience in software development and IT support.
               </p>
             </div>
 

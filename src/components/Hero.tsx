@@ -53,10 +53,9 @@ const Hero = () => {
 
               {/* Description */}
               <p className="text-base md:text-lg text-primary-foreground/85 leading-relaxed max-w-xl mx-auto md:mx-0 animate-fade-in animate-delay-200">
-                Computer Science graduate currently providing first-line IT technical support at Eskom Megawatt Park through
-                the Nkgwete IT Solutions Graduate Internship Programme. I bring a full-stack development background — including
-                the Mbevha Motors Management System built with React, Node.js and PostgreSQL — to enterprise support and
-                problem-solving.
+                I’m a Computer Science graduate and an IT Technical Support Intern at Nkgwete IT Solutions. I support users
+                at Eskom Megawatt Park, and I’ve also built a management system for Mbevha Motors using React, Node.js and
+                PostgreSQL.
               </p>
 
               {/* Tech stack badges */}

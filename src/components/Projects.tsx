@@ -63,15 +63,15 @@ const featuredProjects: FeaturedProject[] = [
     liveUrl: "https://vhalaudzicashloans.co.za",
     githubUrl: "https://github.com/MashuduNemutudi/vlms",
     overview:
-      "A full-stack digital lending platform developed for Vhalaudzi Cash Loan, featuring customer loan applications, administrative management, loan tracking and NuPay API integration. Customers interact with the lending business online while administrators manage applications, customers, loan information and repayments through the system.",
+      "I built a web-based loan platform for Vhalaudzi Cash Loan. Customers can apply online, while staff manage applications, customer and loan records, and repayments. I also integrated NuPay for payment and debit-order processing.",
     problem:
-      "The business needed a digital system to manage its lending operations and reduce reliance on manual, paper-based processes.",
+      "The business needed a way for customers to apply online and for staff to manage loan details and repayments in one place.",
     solution:
-      "I developed a full-stack web-based loan management platform with customer-facing functionality, an administrative system, database integration and NuPay API integration.",
-    result: "A deployed production system accessible through the business's own domain.",
+      "I built the customer application flow and staff tools, connected them to the database, and integrated NuPay into the repayment workflow.",
+    result: "The platform is live at vhalaudzicashloans.co.za.",
     integration: {
       title: "NuPay API integration",
-      body: "The system integrates with NuPay's API to connect the loan management workflow with payment and debit-order processing, so repayment-related operations are handled through the business's existing payment provider rather than manually.",
+      body: "I integrated NuPay’s API for payment and debit-order processing in the repayment workflow.",
     },
     architecture: ["React frontend", "Node.js / Express REST API", "PostgreSQL database", "NuPay API"],
     deployment: ["Frontend → Vercel", "Backend → Render", "Database → PostgreSQL", "Storage → Cloudflare R2"],
@@ -125,12 +125,12 @@ const featuredProjects: FeaturedProject[] = [
     icon: Car,
     liveUrl: "https://mbevha-motors-management-system.vercel.app",
     overview:
-      "A comprehensive full-stack web application I designed and developed while working at Mbevha Motors. It modernises and streamlines the company's operations by replacing manual, paper-based processes with an efficient digital solution covering inventory, vehicle servicing, quotations, invoicing and customer records.",
+      "I built this system while working at Mbevha Motors. It brings inventory, vehicle servicing, quotations, invoices and customer records into one place.",
     problem:
-      "Mbevha Motors managed vehicle services, stock, quotations and invoices manually across paper files and spreadsheets. Records were easy to lose, quotations were slow to produce, and management had no reliable view of the business.",
+      "The team needed one place to manage workshop jobs and business records.",
     solution:
-      "A secure, role-based web platform where staff capture jobs and customers once and reuse that data across services, quotations and invoices — with an administrator dashboard that surfaces inventory levels and business reporting in real time.",
-    result: "A deployed system that improved the company's administrative and workshop-management processes.",
+      "I developed a web platform for staff to manage inventory, service jobs, customers, quotations and invoices.",
+    result: "The system is live and used in the business.",
     architecture: ["React frontend", "Node.js / Express REST API", "PostgreSQL database"],
     technologies: ["React", "Node.js", "Express.js", "PostgreSQL", "REST APIs", "Git"],
     features: [
@@ -165,16 +165,16 @@ const featuredProjects: FeaturedProject[] = [
     icon: Building2,
     liveUrl: "https://mukhuleko.co.za",
     overview:
-      "A full production website built for Mukhuleko Consultants, a South African ICT and facilities services company offering IT support, cybersecurity, cloud, networking, electrical installations, cleaning and security services. The site includes a service request system with a database-backed admin dashboard, automated email notifications, and a complete custom domain, email and hosting setup.",
+      "I built Mukhuleko Consultants’ website and service-request system. Visitors can send a request online, staff can manage it in a password-protected dashboard, and new requests trigger an email notification. I also set up the domain, business email and hosting.",
     problem:
-      "The company had no professional online presence for its range of ICT and facilities services, and no structured way for clients to request a service or for the team to track those requests.",
+      "The company wanted visitors to be able to learn about its services and request help online, with a clear way for staff to track requests.",
     solution:
-      "I designed and built a custom brand-driven marketing site with a 'Request a Service' flow that saves submissions to a live database, a password-protected admin dashboard for tracking and updating request status, and automated email notifications on every new submission.",
+      "I built the website, connected the request form to a database, and added a dashboard for staff to update request statuses. New submissions send an email notification.",
     result:
-      "A fully deployed business website live on its own custom domain, with working business email and an operational request-tracking dashboard.",
+      "The website and request system are live at mukhuleko.co.za.",
     integration: {
       title: "Automated email notifications",
-      body: "New service requests trigger automated email notifications sent through Resend using a verified custom domain, so the business is alerted the moment a client submits a request — no manual checking required.",
+      body: "New requests send an email notification through Resend using the company’s verified domain.",
     },
     architecture: [
       "Next.js 14 App Router",
@@ -228,7 +228,7 @@ const projects = [
   {
     title: "QueueWise – Smart Clinic Scheduling",
     description:
-      "A smart appointment and queue management solution for clinics, reducing patient waiting times through digital booking, queue positioning and real-time status updates.",
+      "A clinic booking and queue app with appointment scheduling, queue positions and status updates for patients and staff.",
     icon: CalendarClock,
     technologies: ["React", "Node.js", "PostgreSQL", "REST APIs"],
     type: "Healthcare Platform",
@@ -242,7 +242,7 @@ const projects = [
   {
     title: "Agrismart",
     description:
-      "An agriculture-focused digital solution helping farmers track and manage farm activities and resources through a clean, data-driven interface.",
+      "An app for recording farm activities and resources, with a dashboard to review the information.",
     icon: Sprout,
     technologies: ["React", "JavaScript", "REST APIs", "Database Design"],
     type: "AgriTech Application",
@@ -256,7 +256,7 @@ const projects = [
   {
     title: "AgriVision – User Management Dashboard",
     description:
-      "Java EE web application with full CRUD functionality. Designed and implemented database structures and system workflows, troubleshot errors, and deployed and tested on the GlassFish server.",
+      "A Java EE web app with CRUD features. I designed the database structure, mapped workflows, fixed bugs and deployed it to GlassFish.",
     icon: Database,
     technologies: ["Java EE", "JSP", "Servlets", "MVC", "GlassFish", "CRUD"],
     type: "Enterprise Application",
@@ -271,7 +271,7 @@ const projects = [
   {
     title: "MediFile App",
     description:
-      "A secure full-stack health record management system built with Java, ReactJS and PostgreSQL, featuring authentication, responsive design and REST API integration.",
+      "A health-record app built with Java, React and PostgreSQL, with sign-in and REST API integration.",
     icon: Activity,
     technologies: ["Java EE", "ReactJS", "PostgreSQL", "REST APIs", "Authentication"],
     type: "Full-Stack Application",
@@ -285,7 +285,7 @@ const projects = [
   {
     title: "Ubuntu Explorer – Web-Based File Explorer",
     description:
-      "Interactive system simulating Linux file navigation, developed at the G20 Tourism Hackathon with a focus on usability and user interaction.",
+      "A browser-based file explorer that mimics Linux navigation, built at the G20 Tourism Hackathon.",
     icon: Globe,
     technologies: ["JavaScript", "HTML", "CSS", "React"],
     type: "Web Application",
@@ -299,7 +299,7 @@ const projects = [
   {
     title: "e-Library-Log – Attendance & Leave Management",
     description:
-      "Attendance and leave management system with role-based access control. Analysed requirements, designed workflows and built the mobile pages powering the system.",
+      "An attendance and leave system with role-based access. I worked on mobile screens for leave requests, schedules, the admin dashboard and notifications.",
     icon: Code,
     technologies: ["React Native", "Expo", "Node.js", "PostgreSQL"],
     type: "Mobile & Web System",
@@ -313,7 +313,7 @@ const projects = [
   {
     title: "KhulumaNathi Chatbot",
     description:
-      "Intelligent chatbot developed in Python with Vula-Vula API integration, focused on local-language interactions for enhanced user communication.",
+      "A Python chatbot using the Vula-Vula API for local-language conversations.",
     icon: Bot,
     technologies: ["Python", "Vula-Vula API", "Team Project"],
     type: "AI/ML Application",
@@ -327,7 +327,7 @@ const projects = [
   {
     title: "GitHub Microservices",
     description:
-      "A collection of backend microservices including a Timestamp Microservice, URL Shortener, Exercise Tracker and Celestial Bodies Database.",
+      "Backend projects including a timestamp service, URL shortener, exercise tracker and celestial bodies database.",
     icon: Code,
     technologies: ["JavaScript", "Node.js", "Express", "PostgreSQL"],
     type: "Microservices",
@@ -538,8 +538,7 @@ const Projects = () => {
               Featured <span className="gradient-text">Projects</span>
             </h2>
             <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-              Applications and systems I've designed and built — from production business platforms to hackathon
-              prototypes and academic full-stack projects.
+              A selection of my work, including systems built for real businesses and projects from hackathons and coursework.
             </p>
           </div>
 
@@ -617,10 +616,10 @@ const Projects = () => {
             <Card className="p-8 bg-gradient-card shadow-soft">
               <div className="flex items-center justify-center gap-4 mb-4">
                 <Github size={30} className="text-primary" aria-hidden="true" />
-                <h3 className="text-2xl font-semibold">Explore more on GitHub</h3>
+                <h3 className="text-2xl font-semibold">More on GitHub</h3>
               </div>
               <p className="text-muted-foreground mb-6">
-                Additional projects, microservices and code samples live on my GitHub profile.
+                More projects and code samples are on my GitHub profile.
               </p>
               <Button size="lg" asChild className="min-h-11 bg-primary-dark hover:bg-primary-dark/90">
                 <a href="https://github.com/MashuduNemutudi" target="_blank" rel="noopener noreferrer">

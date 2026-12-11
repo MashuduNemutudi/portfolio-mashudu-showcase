@@ -7,25 +7,25 @@ const About = () => {
       icon: GraduationCap,
       title: "Education",
       description:
-        "Diploma in Computer Science from Tshwane University of Technology, including a completed Work Integrated Learning placement as a Frontend Developer Intern. Completed a six-month Certificate in Cyber Security at the University of Johannesburg (January–June 2026), certificate pending.",
+        "Diploma in Computer Science from Tshwane University of Technology. I completed my Work Integrated Learning at ICEP and a six-month Certificate in Cyber Security at the University of Johannesburg (January–June 2026); the certificate is pending.",
     },
     {
       icon: Award,
       title: "Achievements",
       description:
-        "Designed and shipped the Mbevha Motors Management System now used in daily operations, Chairperson of Geekulcha Student Society (2025), Scrum Master at MAISH Hackathon, and delivered multiple real-world development projects.",
+        "Built the Mbevha Motors Management System, now used by the business. I was Chairperson of Geekulcha Student Society in 2025 and Scrum Master at MAISH Hackathon.",
     },
     {
       icon: Users,
       title: "Leadership & Mentorship",
       description:
-        "Active leader and mentor. Guided young learners at Kidathon through foundational programming concepts and mentored youth at the Telkom 10x Hackathon, fostering innovation and technical skills.",
+        "I mentored young learners at Kidathon and helped participants with coding challenges at the Telkom 10x Hackathon.",
     },
     {
       icon: BookOpen,
       title: "Continuous Learning",
       description:
-        "Java Fundamentals (Code with Mosh), five freeCodeCamp certifications, HP LIFE business and cybersecurity courses, Scrum Master training, and a completed six-month Certificate in Cyber Security from the University of Johannesburg.",
+        "My training includes Java Fundamentals (Code with Mosh), five freeCodeCamp certificates, HP LIFE business and cybersecurity courses, and Scrum Master training.",
     },
   ];
 
@@ -40,7 +40,7 @@ const About = () => {
               About <span className="gradient-text">Me</span>
             </h2>
             <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-              Computer Science graduate and full-stack developer turning real business problems into working software.
+              Computer Science graduate with experience in software development and IT support.
             </p>
           </div>
 
@@ -49,34 +49,29 @@ const About = () => {
             <Card className="p-6 md:p-12 shadow-soft hover-glow">
               <div className="space-y-6 text-base md:text-lg leading-relaxed">
                 <p>
-                  I'm a <strong>Computer Science graduate</strong> from Tshwane University of Technology with hands-on
-                  experience across the full stack. I completed my Diploma along with Work Integrated Learning as a
-                  Frontend Developer Intern at the Informatics Community Engagement Programme (ICEP), where I built web
-                  and mobile features, integrated APIs and worked in agile delivery teams.
+                  I graduated with a <strong>Diploma in Computer Science</strong> from Tshwane University of Technology
+                  and completed my Work Integrated Learning at the Informatics Community Engagement Programme (ICEP).
+                  There, I built web and mobile features, integrated APIs and worked with an agile team.
                 </p>
                 <p>
-                  I am currently an <strong>IT Technical Support Intern at Nkgwete IT Solutions</strong>, providing
-                  first-line support to users at Eskom Megawatt Park. I troubleshoot hardware, software, connectivity and
-                  system issues, escalate where needed, and assist with day-to-day IT operations while building enterprise
-                  IT support, system administration and IT service management experience.
+                  I’m now an <strong>IT Technical Support Intern at Nkgwete IT Solutions</strong>, supporting users at
+                  Eskom Megawatt Park. I help with hardware, software, connectivity and system issues, and escalate them
+                  when needed.
                 </p>
                 <p>
-                  Previously, I worked as an <strong>Administrator at Mbevha Motors (Pty) Ltd</strong>, where I managed
-                  day-to-day business operations while also designing and building the Mbevha Motors Management System — a
-                  React, Node.js, Express and PostgreSQL platform covering authentication, inventory, vehicle servicing,
-                  quotations and invoicing — which I continue to maintain and expand based on business needs.
+                  At <strong>Mbevha Motors (Pty) Ltd</strong>, I worked in administration and built the management
+                  system the business uses for inventory, vehicle servicing, quotations and invoicing. It’s built with
+                  React, Node.js, Express and PostgreSQL, and I continue to maintain it.
                 </p>
                 <p>
-                  My core toolkit spans <strong>Java</strong>, <strong>JavaScript</strong>, <strong>Python</strong> and{" "}
-                  <strong>SQL</strong>, with production experience in <strong>React</strong>,{" "}
+                  I work with <strong>Java</strong>, <strong>JavaScript</strong>, <strong>Python</strong> and{" "}
+                  <strong>SQL</strong>, and have built projects with <strong>React</strong>,{" "}
                   <strong>React Native</strong>, <strong>Node.js</strong>, <strong>Express</strong> and{" "}
-                  <strong>Java EE</strong>. I've built REST APIs, applied MVC architecture and worked extensively with
-                  PostgreSQL, Oracle SQL and MySQL.
+                  <strong>Java EE</strong>. I’ve also worked with PostgreSQL, Oracle SQL and MySQL.
                 </p>
                 <p>
-                  Beyond code, I lead. As Chairperson of the Geekulcha Student Society (2025), Scrum Master at MAISH
-                  Hackathon and a mentor at Kidathon and the Telkom 10x Hackathon, I've developed the communication and
-                  teamwork skills that make technical work land.
+                  Outside work, I was Chairperson of Geekulcha Student Society in 2025 and Scrum Master at MAISH
+                  Hackathon. I’ve also mentored learners at Kidathon and Telkom 10x Hackathon.
                 </p>
               </div>
             </Card>
@@ -107,10 +102,8 @@ const About = () => {
           <div className="mt-16 text-center animate-fade-in animate-delay-400">
             <Card className="p-8 bg-gradient-card border-0 shadow-soft">
               <blockquote className="text-base md:text-lg text-muted-foreground italic max-w-3xl mx-auto leading-relaxed">
-                "Motivated and detail-oriented Computer Science graduate with practical experience in IT technical support,
-                software development, application support and system troubleshooting. Strong in first-line user support,
-                hardware and software troubleshooting, system administration, and database design, with proven ability to
-                solve problems, collaborate in agile teams and deliver functional software solutions."
+                My experience includes first-line IT support at Eskom Megawatt Park and full-stack development, including
+                a management system used in Mbevha Motors’ day-to-day work.
               </blockquote>
             </Card>
           </div>

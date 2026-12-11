@@ -6,22 +6,22 @@ const Mentorship = () => {
     {
       icon: Users,
       title: "Mentor – Kidathon",
-      description: "Guided young learners through foundational programming concepts, encouraging teamwork, problem-solving, and digital creativity. Helped children discover their passion for technology and coding."
+      description: "Helped young learners work through basic programming concepts and coding activities."
     },
     {
       icon: Award,
       title: "Mentor – Telkom 10x Hackathon",
-      description: "Supported youth participants with coding challenges during the hackathon. Helped foster innovation, collaboration, and technical skills among aspiring developers."
+      description: "Helped participants work through coding challenges during the hackathon."
     },
     {
       icon: Handshake,
       title: "Support Team – FNB App of the Year Hackathon",
-      description: "Assisted participants with setup, technical challenges, and workflow organization. Contributed to smooth event coordination during the national competition."
+      description: "Helped participants with setup and technical issues during the event."
     },
     {
       icon: Award,
       title: "Scrum Master – MAISH 3rd Annual Hackathon",
-      description: "Served as Scrum Master and DevOps lead during the MAISH Hackathon, managing team sprints, facilitating daily stand-ups, and overseeing deployment processes. Ensured smooth collaboration and timely delivery of project milestones."
+      description: "As Scrum Master and DevOps lead, I coordinated sprints, ran stand-ups and helped manage deployments."
     }
   ];
 
@@ -36,7 +36,7 @@ const Mentorship = () => {
               Mentorship & <span className="gradient-text">Community</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Giving back to the tech community through mentorship and event support
+              Mentoring, hackathons and community events
             </p>
           </div>
 
@@ -71,9 +71,8 @@ const Mentorship = () => {
                 <Heart size={32} className="text-primary" />
               </div>
               <p className="text-lg text-muted-foreground italic max-w-2xl mx-auto">
-                "I believe in the power of community and giving back. Mentoring young developers and 
-                contributing to tech events has been one of the most rewarding aspects of my journey 
-                in technology."
+                I’ve mentored learners at Kidathon and Telkom 10x, supported participants at FNB App of the Year, and
+                served as Scrum Master at MAISH Hackathon.
               </p>
             </Card>
           </div>

@@ -170,7 +170,7 @@ const Skills = () => {
               Technical <span className="gradient-text">Skills</span>
             </h2>
             <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-              A toolkit built through full-stack development, first-line IT support and continuous professional learning.
+              Technologies and tools I’ve used in projects, IT support and training.
             </p>
           </div>
 

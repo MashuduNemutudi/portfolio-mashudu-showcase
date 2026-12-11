@@ -87,8 +87,7 @@ const Contact = () => {
               Get In <span className="gradient-text">Touch</span>
             </h2>
             <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-              I'm open to software developer roles and freelance projects. Let's talk about how I can contribute to
-              your team.
+              I’m open to software developer roles and freelance projects. Get in touch if you’d like to work together.
             </p>
           </div>
 
@@ -101,8 +100,7 @@ const Contact = () => {
                   <h3 className="text-xl md:text-2xl font-semibold">Let's Connect</h3>
                 </div>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  Whether you're hiring a developer, need a business system built, or want to discuss a collaboration,
-                  I'd love to hear from you. I typically respond within a day.
+                  Have a role, project or question in mind? Send me a message or reach out on WhatsApp.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3">
                   <Button size="lg" className="min-h-11 bg-success text-success-foreground hover:bg-success/90" asChild>
@@ -229,7 +227,7 @@ const Contact = () => {
                       onChange={handleChange}
                       required
                       className="w-full h-32 resize-none"
-                      placeholder="Tell me about the opportunity or how we can work together..."
+                      placeholder="What would you like to discuss?"
                     />
                   </div>
 
@@ -257,10 +255,9 @@ const Contact = () => {
           {/* Call to Action */}
           <div className="mt-16 text-center animate-fade-in animate-delay-400">
             <Card className="p-8 bg-gradient-card shadow-soft">
-              <h3 className="text-2xl font-semibold mb-4">Ready to work together?</h3>
+              <h3 className="text-2xl font-semibold mb-4">Interested in working together?</h3>
               <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">
-                I build reliable full-stack systems and I'm eager to bring that to a team that's shipping real
-                products.
+                I’m looking for a team where I can contribute to useful software and keep growing as a developer.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 justify-center">
                 <Button size="lg" asChild className="min-h-11 bg-primary-dark hover:bg-primary-dark/90">
